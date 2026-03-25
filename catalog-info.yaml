@@ -1,0 +1,40 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: GSSP-Test9
+  description: Node app that displays time - named GSSP-Test9
+  annotations:
+    github.com/project-slug: Backstage-GoldenImage/GSSP-Test9
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_GoldenImage/GSSP-Test9/main
+    argocd/app-name: gssp-test9
+    backstage.io/kubernetes-id: GSSP-Test9
+    backstage.io/kubernetes-namespace: default
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
+
+
+# apiVersion: backstage.io/v1alpha1
+# kind: Component
+
+# metadata:
+#   name: GSSP-Test9
+#   description: Multi-language service GSSP-Test9
+
+#   annotations:
+#     github.com/project-slug: Backstage-GoldenImage/GSSP-Test9
+#     backstage.io/techdocs-ref: dir:.
+
+#     jenkins.io/job-full-name: GSSP-Test9
+#     argocd/app-name: GSSP-Test9
+
+#     backstage.io/kubernetes-id: GSSP-Test9
+#     backstage.io/kubernetes-namespace: default
+
+# spec:
+#   type: service
+#   owner: development
+#   lifecycle: experimental
